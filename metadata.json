@@ -1,0 +1,8 @@
+{
+  "name": "Saylani-Tech Intelligent Portal",
+  "description": "Smart registration and AI support system for educational and welfare programs featuring Digital ID generation and career guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
